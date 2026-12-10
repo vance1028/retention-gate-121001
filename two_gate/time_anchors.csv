@@ -1,0 +1,5 @@
+source,local_ts,reference_ts,error_sec
+inlet,0.441,0.42,0.012
+tail,0.406,0.42,0.013
+tail,0.588,0.6,0.014
+reserve,0.654,0.64,0.01
