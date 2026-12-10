@@ -1,0 +1,4 @@
+gate,x_m,requested_at_sec,opening_fraction,current_opening,earliest_shift_sec
+inlet,0,0.2,0.6,0,0.15
+outlet,2.4,0.42,0.4,0.2,0.3
+outlet,2.4,0.78,0.85,0.4,0.6
