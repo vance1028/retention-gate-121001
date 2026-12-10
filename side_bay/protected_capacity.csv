@@ -1,0 +1,3 @@
+side_bay,total_capacity,reserved,water_alarm,target_start,max_wait
+retention_east,0.335,0.026,0.028,0.43,0.175
+retention_north,0.402,0.028,0.034,0.51,0.165

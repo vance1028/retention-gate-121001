@@ -1,0 +1,5 @@
+run,stage,latest_action,gate,can_delay,protect
+east_first,1,0.42,transfer,0,retention_north
+north_first,1,0.42,transfer,0,retention_north
+east_first,2,0.65,tail,1,retention_east
+north_first,2,0.65,tail,1,retention_east
