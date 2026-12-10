@@ -1,0 +1,4 @@
+step,gate,opening,planned_at,latest_at,earliest_motion,still_committed
+1,transfer,0.55,0.2,0.27,0.18,1
+2,tail,0.6,0.42,0.56,0.38,0
+3,transfer,0.8,0.64,0.84,0.58,0

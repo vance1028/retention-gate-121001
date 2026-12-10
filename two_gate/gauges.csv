@@ -1,0 +1,5 @@
+source,at_sec,observed_at,boundary,status
+old,0.46,0.47,0.1,measured
+correction,0.46,0.69,0.43,measured
+hole,0.56,0.59,,missing
+upstream,0.62,0.62,0.31,measured

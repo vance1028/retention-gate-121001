@@ -5,3 +5,5 @@
 使用 Linux、支持 C++17 的编译器和 CMake 3.16 或更新版本。CMake 配置后构建 fixture_probe。CTest 注册两组资料检查。也可直接调用 fixture_probe 并传入 cases 下任意一份 snapshot.csv。狭槽参考剖面的入口列出下游实际有水的网格数、最远位置以及最强的下游流量。静水地形上孤立水面和正在推进的水锋可从流量区分。资料均为合成记录。
 
 tailwater.csv 读数为空时表示该秒边界水平未知，给出的不确定度不是默认水深。trial_schedule.csv 是调度员拟办的闸门计划，当前开度及最早可改约时间按对应动作解释。capacity.csv 的有效库容按每米槽宽报告。独立静水及自由水锋参考使用 gate.csv 的边界，现场双闸调度是同一地形的另一试验输入。
+
+two_gate 是同次两闸测量的独立水量对照，已包含连通段转移量和下游排出量。给定额定曲线和现场计划在 rating_runs.csv 与 paired_schedule.csv。volume_contract.csv 给出两段的最大容积与已留给后续的保护容积，按每米槽宽计。gauges.csv 记录现场有效时刻与收到观测的时刻，缺测不是零水位。此数据供离线导入预演，不能用于直接操作真实设备。
