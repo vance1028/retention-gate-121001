@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.16)
+project(Fixture008 LANGUAGES CXX)
+add_executable(fixture_probe fixture_probe.cpp)
+target_compile_features(fixture_probe PRIVATE cxx_std_17)
+enable_testing()
+add_test(NAME first_sample COMMAND fixture_probe "${CMAKE_CURRENT_SOURCE_DIR}/cases/first/sample.csv")
+add_test(NAME second_sample COMMAND fixture_probe "${CMAKE_CURRENT_SOURCE_DIR}/cases/second/sample.csv")
